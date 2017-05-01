@@ -3,4 +3,4 @@
 - @hota@admins.mstdn.social
 - @hota@mstdn.jp
 - @lindwurm@pawoo.net
-- @lindwurm@freezeoeach.xyz
+- @lindwurm@freezepeach.xyz
