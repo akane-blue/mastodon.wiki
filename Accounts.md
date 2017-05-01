@@ -1,0 +1,6 @@
+- @hota@mstdn.maud.io
+- @hota@mstdn.io
+- @hota@admins.mstdn.social
+- @hota@mstdn.jp
+- @lindwurm@pawoo.net
+- @lindwurm@freezeoeach.xyz
