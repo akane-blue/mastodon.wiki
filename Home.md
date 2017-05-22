@@ -43,7 +43,11 @@
 
 <p><i class="fa fa-linux fa-fw" aria-hidden="true"></i> <em>Docker</em> CE on <em>Debian</em> 8.7 "Jessie"</p>
 
-<p><i class="fa fa-code-fork fa-fw" aria-hidden="true"></i> revision: <i class="fa fa-github-alt fa-fw" aria-hidden="true"></i> <a href="https://github.com/lindwurm/mastodon/tree/hota/1.2.2">lindwurm/mastodon @ hota/1.2.2</a></p>
+<p><i class="fa fa-code-fork fa-fw" aria-hidden="true"></i> revision: <i class="fa fa-github-alt fa-fw" aria-hidden="true"></i> <a href="https://github.com/lindwurm/mastodon/tree/hota/1.3">lindwurm/mastodon @ hota/1.3</a></p>
+
+<p><i class="fa fa-file-image-o fa-fw" aria-hidden="true"></i> アカウントのメディア一覧（from <i class="fa fa-github-alt fa-fw" aria-hidden="true"></i> <a href="https://github.com/pixiv/mastodon/tree/pawoo">pixiv/mastodon</a>）</p>
+
+<p><i class="fa fa-code-fork fa-fw" aria-hidden="true"></i> 本家との差分について: <i class="fa fa-github-alt fa-fw" aria-hidden="true"></i> <a href="https://gist.github.com/lindwurm/dc545efa3c881ccff19190a15964825b">lindwurm/v1.3.3_compare.mkdn</a></p>
 
 <br>
 
