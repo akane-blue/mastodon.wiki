@@ -1,5 +1,7 @@
 hota/lindwurm のアカウント一覧。どこか止まったときはこのへん。
 
+* active: :x: のアカウントについては負荷軽減とか様々なアレで 🔒 です
+
 | active? | username@instance | profile link | about |
 |:---:|:---|:---|:---|
 | :o: | `@hota@mstdn.maud.io` | https://mstdn.maud.io/@hota | Main. 自鯖。
