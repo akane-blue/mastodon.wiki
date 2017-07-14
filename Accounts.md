@@ -9,6 +9,7 @@ hota/lindwurm のアカウント一覧。どこか止まったときはこのへ
 | :x: | `@hota@admins.mstdn.social` | https://admins.mstdn.social/@hota | 管理者向け箪笥
 | :x: | `@hota@mstdn.jp` | https://mstdn.jp/@hota | 名残
 | :x: | `@lindwurm@pawoo.net` | https://pawoo.net/@lindwurm | pixiv連携用
+| :x: | `@lindwurm@music.pawoo.net` | https://music.pawoo.net/@lindwurm | 独自機能見たかったので
 | :x: | `@lindwurm@mastodon.social` | https://mastodon.social/@lindwurm | 発掘された [*]
 | :x: | `@lindwurm@freezepeach.xyz` | https://freezepeach.xyz/lindwurm | 旧
 
