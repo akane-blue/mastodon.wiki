@@ -7,6 +7,7 @@ hota/lindwurm のアカウント一覧証明
 |:---:|:---|:---|:---|
 | :o: | `@hota@mstdn.maud.io` | https://mstdn.maud.io/@hota | Main. 自鯖。
 | :o: | `@hota@mstdn.io` | https://mstdn.io/@hota | メンテ時退避先
+| :o: | `@hota@mstdn.nere9.help` | https://mstdn.nere9.help/@hota | 寝れない
 | :o: | `@hota@mstdn.jp` | https://mstdn.jp/@hota | 名残
 | :o: | `@hota@kyubitter.xyz` | https://kyubitter.xyz/hota | きつね
 | :x: | `@hota@admins.mstdn.social` | https://admins.mstdn.social/@hota | 管理者向け箪笥
