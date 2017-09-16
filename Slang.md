@@ -7,6 +7,25 @@
 * 誰かのトゥートに対して賞賛をあらわすことば。
 * LTLなどへの空中での言及もあり
 
+### かぼるー
+
+![](https://mstdn.maud.io/system/media_attachments/files/000/446/205/small/5970585003f39836.jpg)
+
+* 元ネタ:
+    * ユウラシア「ウケるー」(ノラと皇女と野良猫ハート)
+        * ![](https://mstdn.maud.io/system/media_attachments/files/000/287/686/small/c92fd1bf3d13baeb.jpg)
+    * [@kabo_mp3](https://mstdn.maud.io/@kabo_mp3)
+
+### かぼらないで！
+
+![](https://mstdn.maud.io/system/media_attachments/files/000/446/206/small/ebad0814fc4d1e43.jpg)
+
+* 元ネタ:
+    * 黒木未知「ウケないで！」(ノラと皇女と野良猫ハート)
+        * ![](https://mstdn.maud.io/system/media_attachments/files/000/453/769/small/b05d573f5382930f.jpg)
+    * [@kabo_mp3](https://mstdn.maud.io/@kabo_mp3)
+* 「かぼるー」に対する返事。テキストだったり画像だったりは自由。
+
 ### これえらいっ / これえらいよ
 
 * 「これ」と明示しているときは一つ前にブーストしたトゥートに対して使うパターンが多い。
@@ -28,7 +47,25 @@
         * (だいたいはsidekiq全部上がりきってないけど投稿投げれるタイミング)
     * @akane の「だん！」を待ってからのトゥート
 
+### ましまろです
+
+* なんとも言えない気持ちになったときとかに理由を添えてお気持ちを表明する。
+    * 類義語: 「無になる」「アになる」「ア」
+    * 使用例: **「sidekiqの再試行が600から減らないのでましまろです」**
+* [お家に帰るまでがましまろです](http://www.web-marmalade.com/products/mashimaro/) のタイトルをもじって遊んでいた結果生まれたとされる。
+
+### 山田うどん
+
+* 関東に展開するうどんチェーン店。 http://www.yamada-udon.co.jp/index.html
+* もしくはロゴが似ている(かもしれない) [LineageOS](https://www.lineageos.org/) のこと。
+    * 「山田うどんOS」と呼ばれているときは確実にこちらのこと。
+
+### got kotonaki
+
+* 事なきを得た
+* 元ネタはGoogle翻訳の日→英
+
 ### ！
 
-* 感嘆符。
-* @akane が「へいますたー！」したときにmaster追随を感じ取った末代が使う気づきのしるし。
+    * 感嘆符。
+    * @akane が「へいますたー！」したときにmaster追随を感じ取った末代が使う気づきのしるし。
