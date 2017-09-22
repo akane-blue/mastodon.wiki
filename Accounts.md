@@ -10,7 +10,6 @@ hota/lindwurm のアカウント一覧証明
 | :o: | `@hota@mstdn.nere9.help` | https://mstdn.nere9.help/@hota | 寝れない
 | :o: | `@hota@mstdn.jp` | https://mstdn.jp/@hota | 名残
 | :o: | `@hota@kyubitter.xyz` | https://kyubitter.xyz/hota | きつね
-| :x: | `@hota@admins.mstdn.social` | https://admins.mstdn.social/@hota | 管理者向け箪笥
 | :x: | `@lindwurm@freezepeach.xyz` | https://freezepeach.xyz/lindwurm | 旧
 | :x: | `@lindwurm@mastodon.social` | https://mastodon.social/@lindwurm | 発掘された [*]
 | :x: | `@lindwurm@pawoo.net` | https://pawoo.net/@lindwurm | pixiv連携用
