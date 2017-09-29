@@ -38,6 +38,15 @@
 * 普通にこわいときも言う。
 * 誰かの「こわくなってきた」から伝播して、同じ気持ちになったひとが「こわいね」と続くのが一般的。
 
+### コンピューターサイエンス / computer science
+
+> that's computer science 😄
+
+![](https://mstdn.maud.io/system/media_attachments/files/000/558/683/original/b02d5341a4dd96bf.png)
+
+* 元ネタはhotaが docker-compose と格闘しているときにGitHubで見つけた [Issueのコメント欄](https://github.com/docker/compose/issues/4181#issuecomment-317120015) 。
+* ここから転じて、PCなどを再起動することをこのように言うことがある。
+
 ### だん！
 
 > もしかして: done
