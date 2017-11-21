@@ -8,8 +8,9 @@ hota/lindwurm のアカウント一覧証明
 | :o: | `@hota@mstdn.maud.io` | https://mstdn.maud.io/@hota | Main. 自鯖。
 | :o: | `@hota@mstdn.io` | https://mstdn.io/@hota | メンテ時退避先
 | :o: | `@hota@mstdn.nere9.help` | https://mstdn.nere9.help/@hota | 寝れない
+| :o: | `@hota@social.mikutter.hachune.net` | https://social.mikutter.hachune.net/@hota | ておくれ
 | :o: | `@hota@mstdn.jp` | https://mstdn.jp/@hota | 名残
-| :o: | `@hota@kyubitter.xyz` | https://kyubitter.xyz/hota | きつね
+| :x: | `@hota@kyubitter.xyz` | https://kyubitter.xyz/hota | きつね
 | :x: | `@lindwurm@freezepeach.xyz` | https://freezepeach.xyz/lindwurm | 旧
 | :x: | `@lindwurm@mastodon.social` | https://mastodon.social/@lindwurm | 発掘された [*]
 | :x: | `@lindwurm@pawoo.net` | https://pawoo.net/@lindwurm | pixiv連携用
