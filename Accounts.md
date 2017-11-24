@@ -1,7 +1,14 @@
-hota/lindwurm のアカウント一覧証明
+## hota/lindwurm のアカウント一覧証明
 
-* active: :o: のアカウントはどっか止まった時に上から順に使ったりします
-* active: :x: のアカウントについては負荷軽減とか様々なアレで 🔒 です
+とりあえず GitHub:@lindwurm が本人なことの証明とかしておく
+
+* https://keybase.io/hota
+* https://gist.github.com/lindwurm/a2a2d7860a331cd41bbadaa3dc05f47f
+
+### OStatus/ActivityPub Fediverse 上のアカウントの一覧
+
+* :o: のアカウントはどっか止まった時に上から順に使ったりします
+* :x: のアカウントについては負荷軽減とか様々なアレで 🔒 です
 
 | ? | username@instance | about |
 |:---:|:---|:---|
